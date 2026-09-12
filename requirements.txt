@@ -1,0 +1,41 @@
+# QuickBooks Invoice Automation - Requirements
+# Install with: pip install -r requirements.txt
+
+# FastAPI Framework
+fastapi==0.104.1
+uvicorn[standard]>=0.23.0
+
+# Frontend
+streamlit==1.28.1
+
+# OCR & Image Processing
+opencv-python>=4.5.0
+opencv-contrib-python>=4.5.0
+pytesseract>=0.3.10
+Pillow>=10.0.1
+paddleocr>=2.6.0
+PyMuPDF>=1.23.0
+numpy>=1.19.0
+
+# LLM & AI
+google-generativeai>=0.3.0
+
+# QuickBooks Integration
+intuit-oauth>=1.2.5
+python-quickbooks>=0.9.7
+
+# Database
+sqlalchemy>=2.0.0
+psycopg2-binary>=2.9.0
+
+# Authentication & Security
+python-jose[cryptography]>=3.3.0
+
+# Utilities
+python-dateutil>=2.8.0
+python-dotenv>=1.0.0
+
+# Optional: Development
+pytest>=7.0.0
+black>=23.0.0
+flake8>=6.0.0

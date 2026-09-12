@@ -1,0 +1,59 @@
+# Environment Variables (NEVER commit .env)
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+.Python
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Virtual Environments
+.venv/
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.sublime-project
+*.sublime-workspace
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Credentials and Secrets (CRITICAL)
+CLIENT ID*
+credentials.json
+client_secret.json
+token.json
+access_token.json
+*.key
+*.pem
+
+# Runtime and Temporary Files
+seen_invoices.json
+temp_*
+*.log
+logs/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
